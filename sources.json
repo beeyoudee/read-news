@@ -1,0 +1,20 @@
+[
+  { "name": "Lowcountry Land Trust", "desk": "Johns Island", "feedUrl": "https://lowcountrylandtrust.org/feed/" },
+
+  { "name": "Coastal Conservation League", "desk": "Charleston", "feedUrl": "https://coastalconservationleague.org/feed/" },
+  { "name": "Post and Courier", "desk": "Charleston", "feedUrl": "https://www.postandcourier.com/search/?f=rss&t=article&c=news&l=50&s=start_time&sd=desc" },
+  { "name": "Charleston City Paper", "desk": "Charleston", "feedUrl": "https://charlestoncitypaper.com/feed/" },
+  { "name": "Live 5 News", "desk": "Charleston", "feedUrl": "https://www.live5news.com/arc/outboundfeeds/rss/?outputType=xml" },
+  { "name": "Count on 2", "desk": "Charleston", "feedUrl": "https://www.counton2.com/feed/" },
+  { "name": "SC Public Radio", "desk": "Charleston", "feedUrl": "https://www.southcarolinapublicradio.org/news.rss" },
+  { "name": "Holy City Sinner", "desk": "Charleston", "feedUrl": "https://holycitysinner.com/api/rss/content.rss" },
+  { "name": "City Council agendas", "desk": "Charleston", "feedUrl": "https://www.charleston-sc.gov/RSSFeed.aspx?ModID=65&CID=City-Council-7" },
+  { "name": "City Council videos", "desk": "Charleston", "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxDws_o-1voXBNOAZ17gZxw" },
+  { "name": "Charleston Moves", "desk": "Charleston", "feedUrl": "https://charlestonmoves.org/feed/" },
+
+  { "name": "Palmetto Walk Bike", "desk": "South Carolina", "feedUrl": "https://palmettowalkbike.com/feed/" },
+
+  { "name": "Pitchfork", "desk": "Interests", "feedUrl": "https://pitchfork.com/feed/feed-news/rss" },
+  { "name": "NPR Music", "desk": "Interests", "feedUrl": "https://feeds.npr.org/1039/rss.xml" },
+  { "name": "Aquarium Drunkard", "desk": "Interests", "feedUrl": "https://aquariumdrunkard.com/feed" }
+]
