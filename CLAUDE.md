@@ -5,6 +5,43 @@ A PM instance of Claude (in the claude.ai chat app) plans the work, writes
 your prompts, and reviews your commits by reading files you leave on disk.
 The human relays messages between you and carries final authority.
 
+## Project overview
+
+read-news is Ben's personal news reader for Charleston, SC. It runs only on
+Ben's Mac. Step 1 (current): collect items from RSS feeds into SQLite and
+show a plain list. No AI and no design yet — ideas go to `BACKLOG.md`.
+
+- Stack (D-1 in `DECISIONS.md`): Node + TypeScript (run with `tsx`, no build
+  step), SQLite via `better-sqlite3`, `rss-parser`, a tiny `node:http` server
+  rendering plain HTML.
+- `sources.json` — the feeds: `name`, `desk`, `feedUrl`. Desk order in this
+  file is the section order on the page.
+- `src/fetch.ts` — pulls every feed in parallel; one failure never stops the
+  others; de-dupes by link.
+- `src/serve.ts` — page at http://localhost:3000: last 24h, newest first,
+  grouped by desk.
+- `src/db.ts` — schema and queries. DB lives at `data/news.db` (gitignored).
+  **Every table has an `ownerId` column (default `"ben"`)** for multi-user
+  later; keep that rule for any new table.
+- `scripts/schedule-*.sh` — hourly fetch via a per-user launchd agent.
+- Ben knows basic HTML/CSS, not Node: explain run steps in plain language.
+
+## How to run
+
+```
+npm install              # once, after cloning or when package.json changes
+npm run fetch            # pull all feeds into data/news.db
+npm run serve            # page at http://localhost:3000 (Ctrl+C to stop)
+npm run schedule:on      # hourly fetch via launchd (also: schedule:off, schedule:status)
+npm run check            # typecheck + lint — must be clean before any commit
+```
+
+There is no test suite yet; `npm run check` is the configured check. Fetch
+log from the hourly job: `data/fetch.log`. Inspect the DB with
+`sqlite3 data/news.db`.
+
+TypeScript is pinned to 6.0.x: typescript-eslint 8 does not support TS 7.
+
 ## Session-start protocol
 
 When a session opens with "Follow the CLAUDE.md session-start protocol":
