@@ -11,7 +11,13 @@
 
 # PM's private files
 .pm/
+.pm-review.md
+.pm/PM_HANDOFF
 
 # Dependencies / build
 node_modules/
 dist/
+
+
+# Local database and fetch logs
+data/

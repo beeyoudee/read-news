@@ -1,0 +1,32 @@
+{
+  "name": "read-news",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Personal news reader for Charleston, SC: collects RSS feeds into SQLite and shows a plain list.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "fetch": "tsx src/fetch.ts",
+    "serve": "tsx src/serve.ts",
+    "schedule:on": "sh scripts/schedule-on.sh",
+    "schedule:off": "sh scripts/schedule-off.sh",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "check": "npm run typecheck && npm run lint"
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "rss-parser": "^3.13.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^22.20.7",
+    "eslint": "^9.39.5",
+    "tsx": "^4.23.15",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.74.0"
+  }
+}
