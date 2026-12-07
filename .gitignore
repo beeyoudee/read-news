@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+
+# Secrets / env
+.env
+.env.*
+!.env.example
+
+# Transient PM review file (see CLAUDE.md)
+.pm-review.md
+
+# PM's private files
+.pm/
+
+# Dependencies / build
+node_modules/
+dist/
