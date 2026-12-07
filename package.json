@@ -12,6 +12,7 @@
     "serve": "tsx src/serve.ts",
     "schedule:on": "sh scripts/schedule-on.sh",
     "schedule:off": "sh scripts/schedule-off.sh",
+    "schedule:status": "sh scripts/schedule-status.sh",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
     "check": "npm run typecheck && npm run lint"
